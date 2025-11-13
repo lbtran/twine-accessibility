@@ -1,0 +1,491 @@
+:: StoryTitle
+Dave Matthews Band
+
+
+:: StoryData
+{
+  "ifid": "C0C1FFA5-AB4F-404E-8567-C053E5F21186",
+  "format": "SugarCube",
+  "format-version": "2.37.3",
+  "start": "Introduction",
+  "zoom": 1
+}
+
+
+:: Contact Host A about Migrant A {"position":"300,2750","size":"100,100"}
+Player: Hi, how was meeting with Migrant A?
+
+[[Response From Host->Host A's response to you about Migrant A #1]]
+
+
+:: Contact Host B about Migrant A {"position":"875,2800","size":"100,100"}
+Player: Hi, how was meeting with Migrant A?
+
+[[Response From Host->Host B's response to you about Migrant A]]
+
+
+:: Contact Host C about Migrant A {"position":"1425,2800","size":"100,100"}
+Player: Hi, how was meeting with Migrant A?
+
+[[Response From Host->Host C's response to you about Migrant A #1]]
+
+
+:: Contact the potential hosts A. {"position":"650,1475","size":"100,100"}
+Pick one of th potential host to contact:
+
+[[Private host A->Private host A A.]]
+
+[[Faith Based Host A->Faith Based Host A A.]]
+
+[[Faith Based Host B->Faith Based Host B A.]]
+
+
+
+
+:: Do you want to Finalize the process and have Migrant A move in to Host A? {"position":"300,3250","size":"100,100"}
+Do you want to Finalize the process and have Migrant A move in?
+
+[[Yes->Have Migrant A Move In To Host A]]
+[[No->Contact the potential hosts A.]] 
+
+
+:: Do you want to Finalize the process and have Migrant A move in to Host B? {"position":"875,3050","size":"100,100"}
+Do you want to Finalize the process and have Migrant A move in?
+
+[[Yes->Have Migrant A Move In To Host B]]
+[[No->Contact the potential hosts A.]] 
+
+
+:: Do you want to Finalize the process and have Migrant A move in to Host C? {"position":"1425,3300","size":"100,100"}
+Do you want to Finalize the process and have Migrant A move in?
+
+[[Yes->Have Migrant A Move In To Host C]]
+[[No->Contact the potential hosts A.]] 
+
+
+:: Faith Based Host A A. {"position":"825,1650","size":"100,100"}
+A medium-large size church in the north end of Chicago. 
+Has a strong community that is eager to host migrants. Cleared out a huge unused space in the church building to make living space for the family. 
+Some of the community members in the congregation are Spanish speakers. 
+Emphasizes the importance of community, and wants the family to be a big part of it.
+There are schools around the area that the kids can go to.
+Raised enough resources through a fundraiser to support the migrant’s needs for an extended period of time.
+
+[[Hello, FBHA A.]]
+
+
+:: Faith Based Host B A. {"position":"1300,1650","size":"100,100"}
+A small, urban church on the west side.
+Small community of around 100 people visiting regularly on Sundays.
+An urban community with connections to organizations that support asylum seeking migrants. 
+The community is overall positive about the hosting, but there are certain concerns about insurance and maintenance.
+Doesn’t have a Spanish speaking individual in the church, but are looking for volunteers who are willing to help.
+Set aside a small room within the church for a housing space. 
+There are multiple schools around the area and public transport available.
+
+[[Hello, FBHB A.]]
+
+
+
+:: Have Migrant A Move In To Host A {"position":"300,3375","size":"100,100"}
+The private host wasn’t able to accommodate Migrant A well into their community, and left them with multiple issues that had to be resolved. The kids had difficulties going to school on a constant basis since the available institution was far from the host’s residence, and migrant A could not drive there. 
+The size of the room they provided the family also turned out to be too small, with all of them not being able to sleep on a bed. 
+The language barrier gave them difficulties communicating about housing rules, and asking for daily necessities, as well as supporting them with necessary paperwork to file in order to get work permits and other documents.
+
+
+
+:: Have Migrant A Move In To Host B {"position":"875,3175","size":"100,100"}
+Host: The congregation welcomed the migrant family with hospitality and support. They provided them with a monthly stipend to support them in necessities like groceries and toiletries. The Spanish speaking members of the community helped support the migrants with necessary translations and paperwork, and seemed to become very close with each other. The fund they have raised has kept supporting the family, and they have begun their asylum process, with a court hearing upcoming. 
+There was tension between the host communities about the duration and the amount of support they give to the family, but they have succeeded in providing support towards the migrants and helped them get a solid foundation for them to build their lives in the United States.
+
+
+
+:: Have Migrant A Move In To Host C {"position":"1425,3425","size":"100,100"}
+The church hosting the family started off well, with a proper living space, and a tight knit community trying everything to support the family to get their life in motion. They succeeded in helping them with paperworks and communication thanks to a volunteer member who spoke Spanish, and the mother has successfully got her work permit. However, their resources to sustain the monthly stipend and other support have run dry, forcing them to have the family pay for their own groceries and food. This prevented her from saving up the money to find a permanent housing space, leading them to coexist within the small church without any progress or estimate on when they will be able to gain independence.
+
+
+:: Hello, FBHA A. {"position":"825,1775","size":"100,100"}
+Hello, I work for X housing group, and I have a migrant needing a host to house them. I would love to discuss your preferences in terms of hosting guests. 
+
+[[What is your preferred number of guests to have?->What is your preferred number of guests to have? FBHA A.]] 
+[[How long can you host the guest, and how early can you have them move in?->How long can you host the guest, and how early can you have them move in? FBHA A.]] 
+[[Would you be able to provide language support?->Would you be able to provide language support? FBHA A.]] 
+[[Is there a school district nearby? How can the kids commute?->Is there a school district nearby? How can the kids commute? FBHA A.]]
+
+
+:: Hello, FBHB A. {"position":"1300,1775","size":"100,100"}
+Hello, I work for X housing group, and I have a migrant needing a host to house them. I would love to discuss your preferences in terms of hosting guests. 
+
+
+[[What is your preferred number of guests to have?->What is your preferred number of guests to have? FBHB A.]] 
+[[How long can you host the guest, and how early can you have them move in?->How long can you host the guest, and how early can you have them move in? FBHB A.]] 
+[[Would you be able to provide language support?->Would you be able to provide language support? FBHB A.]] 
+[[Is there a school district nearby? How can the kids commute?->Is there a school district nearby? How can the kids commute? FBHB A.]] 
+
+
+:: Hello, PHA A. {"position":"475,1750","size":"100,100"}
+Hello, I work for X housing group, and I have a migrant needing a host to house them. I would love to discuss your preferences in terms of hosting guests. 
+
+[[What is your preferred number of guests to have?->What is your preferred number of guests to have? PHA A.]] 
+[[How long can you host the guest, and how early can you have them move in?->How long can you host the guest, and how early can you have them move in? PHA A.]] 
+[[Would you be able to provide language support?->Would you be able to provide language support? PHA A.]] 
+[[Is there a school district nearby? How can the kids commute?->Is there a school district nearby? How can the kids commute? PHA A.]]
+
+
+:: Host A's response to you about Migrant A #1 {"position":"300,2875","size":"100,100"}
+Host: They are great! I am worried about communication on English though. We are willing to give it a shot, but it would take some time to get used to for us too. We are also worried about the space we have, since she have 3 kids i am not sure if it’s enough for all of them.
+
+[[Respond Back->Response Back to Host A about Migrant A]]
+
+
+:: Host A's response to you about Migrant A #2 {"position":"300,3125","size":"100,100"}
+Host: Yeah, the closest elementary school is going to be around a 25 minute drive away. We only have one car and my husband uses it to go to work, so it might be difficult for us to accommodate the younger children into the school system.
+
+[[Next->Do you want to Finalize the process and have Migrant A move in to Host A?]]
+
+
+:: Host B's response to you about Migrant A {"position":"875,2925","size":"100,100"}
+Host: The meeting went great! Our congregation is so excited to host them and have them as part of our community! As for the preparation for the move-in, we almost have everything ready, and we are expecting the final pieces in the next few days.
+
+[[Next->Do you want to Finalize the process and have Migrant A move in to Host B?]]
+
+
+:: Host C's response to you about Migrant A #1 {"position":"1425,2925","size":"100,100"}
+Host: The meeting went well! They were shy at first but we definitely had a good conversation going, and our staff are very excited to have the opportunity to host them.
+
+[[Respond Back->Response Back to Host C about Migrant A]]
+
+
+:: Host C's response to you about Migrant A #2 {"position":"1425,3175","size":"100,100"}
+Host: We can certainly try to figure out things earlier. We do have the bare essentials like beds for them to sleep in, so as long as the insurance situation settles down we can have them move in, and gather all the other necessities as they settle down at our church.
+
+[[Next->Do you want to Finalize the process and have Migrant A move in to Host C?]]
+
+
+:: How long can you host the guest, and how early can you have them move in? FBHA A. {"position":"800,1925","size":"100,100"}
+We would need a week to get the rooms furnished but we can have them moved in right away. We made a lot of funds from our fundraiser, so we have enough to support them for over a year to have them settle down and get on their feet.
+
+[[Finished asking questions.->Would you like to match this host with the guest? FBHA A.]] 
+[[Ask some more questions.->Hello, FBHA A.]] 
+
+
+:: How long can you host the guest, and how early can you have them move in? FBHB A. {"position":"1275,1925","size":"100,100"}
+We need at least three weeks to settle with the insurance company to get everything straight for them to move in. We will be doing fundraisers during the meantime for living expenses for them, but right now we are looking for something short term.
+
+[[Finished asking questions.->Would you like to match this host with the guest? FBHB A.]] 
+[[Ask some more questions.->Hello, FBHB A.]] 
+
+
+:: How long can you host the guest, and how early can you have them move in? PHA A. {"position":"275,1925","size":"100,100"}
+We are still preparing to host a guest, so we probably need a week or two before we can host. 
+If your group is financially hosting the family we can have them for up to 6 months.
+We will charge a quarter of the utility bills, but housing is free to the guests.
+
+[[Finished asking questions.->Would you like to match this host with the guest? PHA A.]] 
+[[Ask some more questions.->Hello, PHA A.]] 
+
+
+:: Introduction {"position":"775,350","size":"100,100"}
+You are a housing worker at a nonprofit organization. Your job is to talk to the migrants who come into this facility and match them with a host who is willing to host them. Keep an eye out for the needs that both the guest and the host want while listening to their story.
+
+  [[Phase one: Migrant Interview: Migrant A:]] 
+
+
+:: Is there a school district nearby? How can the kids commute? FBHA A. {"position":"1000,1925","size":"100,100"}
+There are schools around the area that the kids can go to. The kids can use the school buses or public transit. We also have members who are willing to drive them to school and pick them up since their kids goes to the same school.
+
+[[Finished asking questions.->Would you like to match this host with the guest? FBHA A.]] 
+[[Ask some more questions.->Hello, FBHA A.]]
+
+
+:: Is there a school district nearby? How can the kids commute? FBHB A. {"position":"1475,1925","size":"100,100"}
+There is a school district nearby where the kids can go to. It has good access using public transportation, so that would be the main mode of commuting. For the younger kids, there is an elementary school that picks kids up with a school bus.
+
+[[Finished asking questions.->Would you like to match this host with the guest? FBHB A.]] 
+[[Ask some more questions.->Hello, FBHB A.]] 
+
+
+:: Is there a school district nearby? How can the kids commute? PHA A. {"position":"475,1925","size":"100,100"}
+The closest school is 15 minutes away, and it’s only a high school. We do have a car but my husband drives to work so the kids would have to get on the school bus.
+
+[[Finished asking questions.->Would you like to match this host with the guest? PHA A.]] 
+[[Ask some more questions.->Hello, PHA A.]] 
+
+
+:: Meet with Host A A. {"position":"300,2375","size":"100,100"}
+Player: So, after the meeting how did you feel about your host? Is there any concerns about living with them?
+
+[[Get Migrant A's response.->Migrant A's response to Host A]]
+
+
+:: Meet with Host B A. {"position":"875,2425","size":"100,100"}
+Player: So, after the meeting how did you feel about your host? Is there any concerns about living with them?
+
+[[Get Migrant A's response->Migrant A's response to Host B A.]]
+
+
+:: Meet with Host C A. {"position":"1425,2425","size":"100,100"}
+Player: So, after the meeting how did you feel about your host? Is there any concerns about living with them?
+
+[[Get Migrant A's response->Migrant A's response to Host C]]
+
+
+:: Migrant A's response to Host A {"position":"300,2500","size":"100,100"}
+Migrant: The hosts were very nice. We had some trouble communicating without a translator, so I am worried about talking with them after we move in. 
+I am also worried about the school, because the area only has a high school.
+
+[[Respond Back->Response Back to Migrant A about Host A]]
+
+
+:: Migrant A's response to Host B A. {"position":"875,2550","size":"100,100"}
+Migrant: I met some of the members from the church and they were very welcoming! One of them spoke Spanish, and her and I got along really well. The living space is really nice and have most of the furniture that i need. They showed me the schools my kids would go to online, and they are very excited.
+
+[[Respond Back->Response Back to Migrant A about Host B]]
+
+
+:: Migrant A's response to Host C {"position":"1425,2550","size":"100,100"}
+We met with the pastor of the church, and they were very nice. They told us that they are looking for a volunteer who speaks Spanish, which is good. The room is big enough for the four of us. I am worried that we have to wait before moving in, but they are very eager to support me with getting used to the area and using the public transit.
+
+[[Respond Back->Response Back to Migrant A about Host C]]
+
+
+:: Phase one: Migrant Interview: Migrant A: {"position":"900,350","size":"100,100"}
+Migrant A:
+I came to the US from Venezuela, I moved to Colombia and lived there for 5 years, until one of my friends said that I can have a job in Texas. 
+I came into the United States with the hope to settle down with that job in Texas, but the job opportunity fell through, and my family and I were left in here with nothing on our name. 
+We traveled to Chicago after we heard that there are organizations here that may be able to help us, but since then we’ve been staying in a tent outside a police station.
+
+[[Question Pt.1  (Logistical inquiries) A.]] 
+
+
+:: Phase two: Searching for hosts (talking to hosts) A. {"position":"650,1225","size":"100,100"}
+Phase two: Searching for hosts (talking to hosts) 
+
+Now your task is to search and talk with potential host for X. Ask them questions about their preferences, and cross reference it with X’s to find a match.
+
+[[Search->Search A.]]
+
+
+:: Player: A. {"position":"650,1100","size":"100,100"}
+Player: Okay, thank you for answering all my questions. I will try searching for a place for you and will talk to you again.
+
+[[Phase two: Searching for hosts (talking to hosts) A.]]
+
+
+
+:: Preference of Communities (private vs faith based) A. {"position":"775,925","size":"100,100"}
+I am okay with both. But I am worried that having three kids is too much for a normal house...
+
+[[Question Pt.2 (Housing inquiries) A.]] 
+[[Player: A.]]
+
+
+:: Private host A A. {"position":"500,1600","size":"100,100"}
+A couple that resides in the northern suburbs of Chicago. 
+The closest school is a 15 minute drive, and it is only a high school.
+The couple do not speak Spanish but are willing to try to communicate with them.
+Has a guest room available for all four of them. 
+Will provide housing for free, but will charge a quarter of the utility bills
+
+[[Hello, PHA A.]]
+
+
+:: Question Pt.1  (Logistical inquiries) A. {"position":"775,475","size":"100,100"}
+Question Pt.1 
+(Logistical inquiries)
+
+[[Tell me more about your family A.]]
+
+[[What is your immigration status? A.]]
+
+[[What is your employment status? A.]]
+
+
+
+:: Question Pt.2 (Housing inquiries) A. {"position":"750,775","size":"100,100"}
+Question Pt.2 
+(Housing inquiries)
+
+[[Types of support needed (Document, integration, etc) A.]]
+[[Time frame of stay (span, timing of moving in) A.]] 
+[[Preference of Communities (private vs faith based) A.]] 
+[[Transportation A.]] 
+
+
+
+:: Response Back to Host A about Migrant A {"position":"300,3000","size":"100,100"}
+Player: Migrant A was worried about the school district for her younger kids...
+
+[[Response From Host->Host A's response to you about Migrant A #2]]
+
+
+:: Response Back to Host C about Migrant A {"position":"1425,3050","size":"100,100"}
+Player: One concern the migrant had is the wait before the move-in. Is there any way we can cut some time so they can move in earlier?
+
+[[Response From Host->Host C's response to you about Migrant A #2]]
+
+
+:: Response Back to Migrant A about Host A {"position":"300,2625","size":"100,100"}
+Player: Okay, I will talk to the host and see if we can work something out.
+
+[[Contact the host->Contact Host A about Migrant A]]
+
+
+:: Response Back to Migrant A about Host B {"position":"875,2675","size":"100,100"}
+Player: Okay, I will talk to the host and see if we can finalize everything so you can move in.
+
+[[Contact the host->Contact Host B about Migrant A]]
+
+
+:: Response Back to Migrant A about Host C {"position":"1425,2675","size":"100,100"}
+Player: Okay, I will talk to the host and see if we can work on the timing of moving, and then finalize everything for your move-in.
+
+[[Contact the host->Contact Host C about Migrant A]]
+
+
+:: Search A. {"position":"650,1350","size":"100,100"}
+After searching for hosts, you have found 3 possible hosts
+
+[[Contact the potential hosts A.]]
+
+
+
+:: Tell me more about your family A. {"position":"750,625","size":"100,100"}
+Migrant A: I have 3 kids who are with me, the oldest is 16, and then a 9 year old son, and a 2 year old. The oldest two were born in Venezuela, and the youngest was born in Colombia.
+
+[[Question Pt.1  (Logistical inquiries) A.]] 
+
+[[Question Pt.2 (Housing inquiries) A.]]
+
+
+:: Time frame of stay (span, timing of moving in) A. {"position":"625,925","size":"100,100"}
+I would like somewhere to stay for about a year, so I can start working and save up money to find an apartment. I can wait for a little before we move in, but my youngest child is sick right now, and the tent we live in don’t have good shelter.
+
+[[Question Pt.2 (Housing inquiries) A.]] 
+[[Player: A.]]
+
+
+:: Transportation A. {"position":"975,925","size":"100,100"}
+I don’t have a car. I also don’t know a lot about Chicago trains and buses. If someone can help me and my kids learn that would be nice.
+
+
+[[Question Pt.2 (Housing inquiries) A.]] 
+[[Player: A.]]
+
+
+:: Types of support needed (Document, integration, etc) A. {"position":"500,925","size":"100,100"}
+I want someone who can speak Spanish and English. I am having a hard time with documents and i want help reading them in English.
+I also want my kids to go to school. If they can learn English they can help me with the papers too.
+
+[[Question Pt.2 (Housing inquiries) A.]] 
+[[Player: A.]]
+
+
+
+
+:: What is your employment status? A. {"position":"1025,575","size":"100,100"}
+I do not have a job right now. I am trying to get a work permit, but I am having a difficult time with the English documents and the process.
+
+[[Question Pt.1  (Logistical inquiries) A.]] 
+
+[[Question Pt.2 (Housing inquiries) A.]]
+
+
+:: What is your immigration status? A. {"position":"550,575","size":"100,100"}
+I have requested for the asylum status, but i am having trouble with documents and also going to the court because i dont have a car.
+
+[[Question Pt.1  (Logistical inquiries) A.]] 
+
+[[Question Pt.2 (Housing inquiries) A.]]
+
+
+:: What is your preferred number of guests to have? FBHA A. {"position":"700,1925","size":"100,100"}
+We cleared out a huge unused space in the church building to make living space for the family. 
+
+[[Finished asking questions.->Would you like to match this host with the guest? FBHA A.]] 
+[[Ask some more questions.->Hello, FBHA A.]] 
+
+
+:: What is your preferred number of guests to have? FBHB A. {"position":"1175,1925","size":"100,100"}
+We have set aside a small room within the church for a housing space.  It would fit 3 people easily, maybe four if one of them is a child. 
+We do not have a specific preference other than the capacity of the room.
+
+[[Finished asking questions.->Would you like to match this host with the guest? FBHB A.]] 
+[[Ask some more questions.->Hello, FBHB A.]] 
+
+
+:: What is your preferred number of guests to have? PHA A. {"position":"175,1925","size":"100,100"}
+We prefer to have 1 or 2 guests. We only have one guest room, so preferably not too many people, but we can fit some if it’s necessary.
+
+[[Finished asking questions.->Would you like to match this host with the guest? PHA A.]] 
+[[Ask some more questions.->Hello, PHA A.]] 
+
+
+:: Would you be able to provide language support? FBHA A. {"position":"900,1925","size":"100,100"}
+Some of the community members in the congregation are Spanish speakers. They are eager of volunteering to help them with any necessary language support.
+
+[[Finished asking questions.->Would you like to match this host with the guest? FBHA A.]] 
+[[Ask some more questions.->Hello, FBHA A.]] 
+
+
+:: Would you be able to provide language support? FBHB A. {"position":"1375,1925","size":"100,100"}
+We do not have a Spanish speaking member currently working at the church, but we are definitely able to provide basic support. In the meantime, we will be putting fliers around the church to look for volunteers to help with language support.
+
+[[Finished asking questions.->Would you like to match this host with the guest? FBHB A.]] 
+[[Ask some more questions.->Hello, FBHB A.]] 
+
+
+:: Would you be able to provide language support? PHA A. {"position":"375,1925","size":"100,100"}
+We don’t speak Spanish but we are willing to try to communicate with them. we can also try to find people around the neighborhood who are fluent.
+
+[[Finished asking questions.->Would you like to match this host with the guest? PHA A.]] 
+[[Ask some more questions.->Hello, PHA A.]] 
+
+
+:: Would you like to match this host with the guest? FBHA A. {"position":"875,2175","size":"100,100"}
+Would you like to match this host with the guest? 
+
+
+[[Yes ->Yes FBHA A.]]
+
+[[No ->Contact the potential hosts A.]]
+
+
+:: Would you like to match this host with the guest? FBHB A. {"position":"1425,2150","size":"100,100"}
+Would you like to match this host with the guest? 
+
+
+[[Yes ->Yes FBHB A.]]
+
+[[No ->Contact the potential hosts A.]]
+
+
+:: Would you like to match this host with the guest? PHA A. {"position":"300,2125","size":"100,100"}
+Would you like to match this host with the guest? 
+
+
+[[Yes ->Yes PHA A.]]
+
+[[No ->Contact the potential hosts A.]]
+
+
+:: Yes FBHA A. {"position":"875,2300","size":"100,100"}
+Phase three: Guest and Host meet
+Now that we have a match for the host and the guest, your next task is to set up a meeting between the two parties.
+
+[[After the two meet.->Meet with Host B A.]]
+
+
+:: Yes FBHB A. {"position":"1425,2300","size":"100,100"}
+Phase three: Guest and Host meet
+Now that we have a match for the host and the guest, your next task is to set up a meeting between the two parties.
+
+[[Have the two meet.->Meet with Host C A.]]
+
+
+:: Yes PHA A. {"position":"300,2250","size":"100,100"}
+Phase three: Guest and Host meet
+Now that we have a match for the host and the guest, your next task is to set up a meeting between the two parties.
+
+[[After the two meet.->Meet with Host A A.]]
+
